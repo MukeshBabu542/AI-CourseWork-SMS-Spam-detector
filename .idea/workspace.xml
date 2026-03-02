@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bc9a5f5e-dee0-4a85-91a6-ddaec19e0f89" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/sms-spam-classification.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="bc9a5f5e-dee0-4a85-91a6-ddaec19e0f89" name="Changes" comment="SMS spam classifier" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -70,11 +64,25 @@
       <option name="presentableId" value="Default" />
       <updated>1772207554608</updated>
       <workItem from="1772207555731" duration="3019000" />
-      <workItem from="1772268526775" duration="10344000" />
+      <workItem from="1772268526775" duration="10705000" />
     </task>
+    <task id="LOCAL-00001" summary="SMS spam classifier">
+      <option name="closed" value="true" />
+      <created>1772436060197</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1772436060197</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first commit" />
+    <MESSAGE value="SMS spam classifier" />
+    <option name="LAST_COMMIT_MESSAGE" value="SMS spam classifier" />
   </component>
 </project>
